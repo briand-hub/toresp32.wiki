@@ -24,10 +24,10 @@ You can use the proxy from the same network of station interface if you are conn
 Just configure your program to use the proxy (SOCKS5, DNS through SOCKS5 and so on). 
 For example Firefox browser could be set by entering following options on the Proxy configuration (assuming you are connected to default system AP):
 
-HOST SOCKS: **10.0.0.1** Port: **80**
-SOCKSv5 **checked**
-Do not ask for credentials if password has been saved **checked**
-DNS Proxy for SOCKS v5 **checked**
+* HOST SOCKS: **10.0.0.1** Port: **80**
+* SOCKSv5 **checked**
+* Do not ask for credentials if password has been saved **checked**
+* DNS Proxy for SOCKS v5 **checked**
 
 Remember: do not expect high performances on web navigation!
 
