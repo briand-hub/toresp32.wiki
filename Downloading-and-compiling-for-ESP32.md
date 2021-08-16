@@ -5,7 +5,9 @@ You will also need an ESP32 device (find it online from 4 USD). Follow instructi
 
 ## Downloading
 
-`git clone https://github.com/briand-hub/toresp32.git`
+```bash
+$ git clone https://github.com/briand-hub/toresp32.git
+```
 
 ## Compiling
 
