@@ -17,6 +17,12 @@ First, clone the repo:
 $ git clone https://github.com/briand-hub/toresp32
 ```
 
+**WARNING: always refer to the latest release in order to have a stable and working code! For example:**
+
+```bash
+$ git clone https://github.com/briand-hub/toresp32.git -b v1.0.0
+```
+
 Install required libraries and switch the path to project root:
 
 ```bash
