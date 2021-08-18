@@ -9,6 +9,12 @@ You will also need an ESP32 device (find it online from 4 USD). Follow instructi
 $ git clone https://github.com/briand-hub/toresp32.git
 ```
 
+**WARNING: always refer to the latest release in order to have a stable and working code! For example:**
+
+```bash
+$ git clone https://github.com/briand-hub/toresp32.git -b v1.0.0
+```
+
 ## Compiling
 
 Open the download folder VSCode and wait PlatformIO to be ready. Open the file *include/BriandDefines.hxx* if you wish to change some settings.
