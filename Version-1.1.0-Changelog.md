@@ -49,6 +49,7 @@ Statistics shows a better performance on small platforms like ESP32 (all done by
 
 Compiling size:
 
+```
 RAM:   [=         ]  11.3% (used 36952 bytes from 327680 bytes)
 Flash: [======    ]  60.9% (used 1277709 bytes from 2097152 bytes)
 ```
@@ -77,6 +78,7 @@ Avg time Tor stream send (ms): 3 (based on 208 stream cells)
 
 Compiling size:
 
+```
 RAM:   [=         ]  11.3% (used 36968 bytes from 327680 bytes)
 Flash: [======    ]  62.8% (used 1317137 bytes from 2097152 bytes)
 ```
