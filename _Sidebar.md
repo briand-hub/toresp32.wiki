@@ -2,6 +2,8 @@
 
 **[[Introduction]]**
 
+**[[V1.1.0 Changelog]]**
+
 **[[Downloading and compiling for ESP32]]**
 
 **[[Downloading and compiling for Linux]]**
