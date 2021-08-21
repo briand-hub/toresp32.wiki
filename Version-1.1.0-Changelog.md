@@ -25,7 +25,7 @@ New proxy uses now async (FreeRTOS) tasks and separated read/write operations. S
 
 ## Better performances, 8 ready circuits, less memory
 
-Changes to sdkconfig settings allowed to have up to 8 built circuits and max. 6 working proxy connections. A queue has been implemented. Changes to settings led to more RAM available.
+Changes to sdkconfig settings allowed to have up to 8 built circuits and max. 5 (2/3 of 8) working proxy connections. A queue has been implemented. Changes to settings led to more RAM available.
 
 ## Support for ESP32-S2 and ESP32-WRover, full support for SPI RAM
 
