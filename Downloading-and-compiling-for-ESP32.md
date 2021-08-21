@@ -24,3 +24,9 @@ On VSCode click the PlatformIO icon, then click "Build". The first compilation w
 ## Uploading
 
 On VSCode click the PlatformIO then click "Upload" or "Upload and monitor".
+
+## Other platforms: ESP32-S2 or ESP32-WRover 
+
+SPI-RAM enabled devices could be used with increased performances. *sdkoconfig* files are provided for those platforms, just compile with PlatformIO for the right device and always take a look to *platformio.ini* file for setting the right platform/chip.
+
+
