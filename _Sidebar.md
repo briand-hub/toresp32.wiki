@@ -2,7 +2,7 @@
 
 **[[Introduction]]**
 
-**[[V1.1.0 Changelog]]**
+**[[Version 1.1.0 Changelog]]**
 
 **[[Downloading and compiling for ESP32]]**
 
