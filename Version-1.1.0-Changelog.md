@@ -37,7 +37,7 @@ Implemented a small statistics library, statistics are available through `torsta
 
 ## New commands and better, selective, log output
 
-New commands have been added and some other suppressed. Now a unique log command can manage specific levels for output to stdout. See []().
+New commands have been added and some other suppressed. Now a unique log command can manage specific levels for output to stdout. See [[Commands]].
 
 ## Total debug suppression (increased performances)
 
