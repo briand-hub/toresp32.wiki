@@ -1,6 +1,13 @@
 Here a list of the available commands, the same list could be obtained with the *help* command on prompt. Some commands are not available in Linux (they have no sense, such like `reboot` or networking commands).
 Format is COMMAND : description
 
+# v1.1.0
+
+
+
+
+# v1.0.0
+
 ## System commands
 
 ```
