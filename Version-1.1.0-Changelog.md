@@ -21,7 +21,7 @@ In the settings file *BriandDefines.hxx* now is available a new array where you 
 
 ## Faster proxy 
 
-New proxy uses now async (FreeRTOS) tasks and separated read/write operations. Some SDK config settings needed to be updated to achieve good performances and avoid crashes.
+New proxy uses now async (FreeRTOS) tasks and separated read/write operations. Some SDK config settings needed to be updated to achieve good performances and avoid crashes. Now thread-safe and written in standard C++17. Avoided, where possible, FreeRTOS threads.
 
 ## Better performances, 8 ready circuits, less memory
 
